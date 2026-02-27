@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+body {
+  @apply bg-[#050505] text-white font-sans antialiased;
+  background: 
+    radial-gradient(circle at 50% 0%, #1a1500 0%, transparent 70%),
+    radial-gradient(circle at 100% 100%, #1a1000 0%, transparent 50%);
+  background-attachment: fixed;
+}
+
+.glass {
+  @apply bg-white/5 backdrop-blur-xl border border-white/10;
+}
+
+.glass-gold {
+  @apply bg-gradient-to-br from-amber-500/10 to-transparent backdrop-blur-xl border border-amber-500/20;
+}
+
+.btn-primary {
+  @apply bg-[#ff4e00] hover:bg-[#ff6a2a] text-white font-semibold py-3 px-6 rounded-full transition-all active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed shadow-lg shadow-[#ff4e00]/20;
+}
+
+.btn-gold {
+  @apply bg-gradient-to-r from-amber-400 to-amber-600 hover:from-amber-500 hover:to-amber-700 text-black font-bold py-3 px-6 rounded-full transition-all active:scale-95 disabled:opacity-50 shadow-lg shadow-amber-500/20;
+}
+
+.text-gold {
+  @apply bg-gradient-to-b from-amber-200 to-amber-500 bg-clip-text text-transparent font-bold;
+}
+
+.input-field {
+  @apply bg-white/5 border border-white/10 rounded-2xl p-4 focus:outline-none focus:border-amber-500/50 transition-all;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-white/10 rounded-full;
+}
+
